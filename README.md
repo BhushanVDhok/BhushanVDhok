@@ -16,7 +16,7 @@
 ## 🚀 About Me
 
 - 🎓 Information Technology Engineering Student at **PRMCEAM, Badnera**
-- 💻 Passionate Full Stack Developer
+- 💻 Aspiring Full Stack Developer
 - 🔭 Currently working on [Resumix](https://resumix-pl9f0s9a5-bhushan-vikas-dhoks-projects.vercel.app)
 - 🌱 Currently learning AI-powered full-stack development
 - 🧠 Interested in Artificial Intelligence and Software Engineering
