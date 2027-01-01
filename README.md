@@ -55,5 +55,5 @@
 </p>
 
 <p align="center">
-  ⭐️ From <a href="https://github.com/bhushan-dhok">Bhushan Dhok</a>
+  ⭐️ From <a href="https://github.com/BhushanVDhok">Bhushan Dhok</a>
 </p>
