@@ -54,8 +54,6 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=bhushan-dhok&theme=tokyonight&hide_border=true" />
 </p>
 
----
-
 <p align="center">
   ⭐️ From <a href="https://github.com/bhushan-dhok">Bhushan Dhok</a>
 </p>
