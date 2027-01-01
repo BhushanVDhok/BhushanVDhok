@@ -16,7 +16,7 @@
 ## 🚀 About Me
 
 - 🎓 Information Technology Engineering Student at **PRMCEAM, Badnera**
-- 🔭 Currently working on [DevVault]
+- 🔭 Currently working on DevVault
 - 🌱 Currently learning AI-powered full-stack development
 - 🧠 Interested in Artificial Intelligence and Software Engineering
 - ⚡ Love building real-world projects and solving problems
@@ -27,7 +27,7 @@
 
 ### 👨‍💻 Programming Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,js,ts" />
+  <img src="https://skillicons.dev/icons?i=cpp,js,python" />
 </p>
 
 ### 🎨 Frontend Development
