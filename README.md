@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Bhushan Dhok</h1>
 
-<h3 align="center">💻 Full Stack Developer</h3>
+<h3 align="center">💻Aspiring Full Stack Developer</h3>
 
 <p align="center">
   <a href="mailto:dhokbhushan172@gmail.com">
