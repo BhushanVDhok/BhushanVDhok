@@ -51,14 +51,6 @@
   <img src="https://skillicons.dev/icons?i=git,github,postman,vscode" />
 </p>
 
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bhushan-dhok&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
-
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=bhushan-dhok&theme=tokyonight&hide_border=true" />
 </p>
