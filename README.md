@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Bhushan Dhok</h1>
 
-<h3 align="center">💻Aspiring Full Stack Developer</h3>
+<h3 align="center">💻 Aspiring Full Stack Developer</h3>
 
 <p align="center">
   <a href="mailto:dhokbhushan172@gmail.com">
@@ -15,7 +15,7 @@
 
 ## 🚀 About Me
 
-- 🎓 Computer Science Engineering Student
+- 🎓 Information Technology Engineering Student at **PRMCEAM, Badnera**
 - 💻 Passionate Full Stack Developer
 - 🔭 Currently working on [Resumix](https://resumix-pl9f0s9a5-bhushan-vikas-dhoks-projects.vercel.app)
 - 🌱 Currently learning AI-powered full-stack development
